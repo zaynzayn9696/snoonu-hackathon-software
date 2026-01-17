@@ -1,0 +1,274 @@
+/* ============================================
+   RESTAURANT CARD - WORLD-CLASS DESIGN
+   ============================================ */
+
+.restaurant-card {
+  position: relative;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid #f0f0f0;
+}
+
+.restaurant-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 
+    0 25px 50px rgba(0, 0, 0, 0.12),
+    0 0 0 2px rgba(227, 24, 55, 0.15);
+  border-color: rgba(227, 24, 55, 0.2);
+}
+
+.restaurant-card:active {
+  transform: translateY(-4px) scale(1.01);
+  transition: all 0.1s ease;
+}
+
+/* Image Container */
+.restaurant-image-container {
+  position: relative;
+  height: 180px;
+  overflow: hidden;
+}
+
+.restaurant-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.restaurant-card:hover .restaurant-image {
+  transform: scale(1.1);
+}
+
+/* Gradient Overlay */
+.restaurant-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.7) 0%,
+    rgba(0, 0, 0, 0.3) 40%,
+    transparent 100%
+  );
+  pointer-events: none;
+}
+
+/* Promo Badge */
+.restaurant-promo {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 8px 14px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 700;
+  color: white;
+  z-index: 5;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.restaurant-promo.red {
+  background: linear-gradient(135deg, #E31837, #ff4757);
+}
+
+.restaurant-promo.green {
+  background: linear-gradient(135deg, #10b981, #34d399);
+}
+
+.restaurant-promo.orange {
+  background: linear-gradient(135deg, #f59e0b, #fbbf24);
+}
+
+/* Favorite Button */
+.restaurant-favorite {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  width: 40px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.95);
+  border: none;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  transform: scale(0.8);
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  z-index: 5;
+}
+
+.restaurant-card:hover .restaurant-favorite {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.restaurant-favorite:hover {
+  background: white;
+}
+
+.restaurant-favorite svg {
+  color: #d1d5db;
+  transition: all 0.2s ease;
+}
+
+.restaurant-favorite:hover svg {
+  color: #E31837;
+  fill: #E31837;
+}
+
+/* Bottom Info on Image */
+.restaurant-image-info {
+  position: absolute;
+  bottom: 14px;
+  left: 14px;
+  right: 14px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  z-index: 5;
+}
+
+.restaurant-name {
+  font-size: 20px;
+  font-weight: 800;
+  color: white;
+  margin: 0;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  max-width: 70%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  transition: transform 0.3s ease;
+}
+
+.restaurant-card:hover .restaurant-name {
+  transform: translateX(4px);
+}
+
+.restaurant-delivery-time {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.restaurant-delivery-time svg {
+  color: #6b7280;
+}
+
+.restaurant-delivery-time span {
+  font-size: 13px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* Content */
+.restaurant-content {
+  padding: 18px;
+}
+
+/* Rating Row */
+.restaurant-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.restaurant-rating-badge {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 6px 10px;
+  background: #fef3c7;
+  border-radius: 10px;
+}
+
+.restaurant-rating-badge svg {
+  color: #f59e0b;
+  fill: #f59e0b;
+}
+
+.restaurant-rating-value {
+  font-size: 14px;
+  font-weight: 700;
+  color: #b45309;
+}
+
+.restaurant-reviews {
+  font-size: 13px;
+  color: #6b7280;
+}
+
+/* Categories */
+.restaurant-categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.restaurant-category-tag {
+  padding: 6px 12px;
+  background: #f3f4f6;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #4b5563;
+  transition: all 0.2s ease;
+}
+
+.restaurant-card:hover .restaurant-category-tag {
+  background: #fee2e2;
+  color: #E31837;
+}
+
+/* Footer */
+.restaurant-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 14px;
+  border-top: 1px solid #f3f4f6;
+}
+
+.restaurant-delivery-fee {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #6b7280;
+}
+
+.restaurant-delivery-fee svg {
+  color: #9ca3af;
+}
+
+.restaurant-view-menu {
+  padding: 10px 18px;
+  background: linear-gradient(135deg, rgba(227, 24, 55, 0.1), rgba(255, 71, 87, 0.1));
+  border: none;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #E31837;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.restaurant-view-menu:hover {
+  background: linear-gradient(135deg, #E31837, #ff4757);
+  color: white;
+  transform: translateX(4px);
+  box-shadow: 0 4px 15px rgba(227, 24, 55, 0.3);
+}

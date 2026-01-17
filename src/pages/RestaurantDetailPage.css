@@ -1,0 +1,352 @@
+/* Restaurant Detail Page - Full Page */
+.restaurant-detail-page.full-page {
+  background: linear-gradient(180deg, #ffffff 0%, #f8f9fa 100%);
+  min-height: calc(100vh - 72px);
+}
+
+.restaurant-detail-container {
+  max-width: 960px;
+  margin: 0 auto;
+  padding-bottom: 100px;
+}
+
+/* Hero */
+.restaurant-hero {
+  height: 320px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+
+.restaurant-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.3) 0%, transparent 50%, rgba(0,0,0,0.5) 100%);
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 20px;
+}
+
+.restaurant-back-btn,
+.restaurant-fav-btn {
+  width: 44px;
+  height: 44px;
+  background: white;
+  border: none;
+  border-radius: 12px;
+  color: #1a1a2e;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: all 0.2s ease;
+}
+
+.restaurant-back-btn:hover,
+.restaurant-fav-btn:hover {
+  transform: scale(1.05);
+}
+
+.restaurant-fav-btn.active {
+  background: #fee2e2;
+  color: #E31837;
+}
+
+/* Info Card */
+.restaurant-info-card {
+  background: white;
+  margin: -50px 20px 0;
+  padding: 28px;
+  border-radius: 24px;
+  position: relative;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.12);
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.restaurant-info-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.restaurant-info-header h1 {
+  font-size: 24px;
+  font-weight: 800;
+  color: #1a1a2e;
+  margin: 0;
+}
+
+.restaurant-rating-badge {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  background: #fef3c7;
+  padding: 6px 10px;
+  border-radius: 8px;
+  flex-shrink: 0;
+}
+
+.restaurant-rating-badge span {
+  font-size: 14px;
+  font-weight: 700;
+  color: #92400e;
+}
+
+.restaurant-reviews {
+  font-weight: 500;
+  color: #b45309;
+}
+
+.restaurant-categories-text {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 0 0 16px;
+}
+
+.restaurant-meta {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.restaurant-meta-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: #4b5563;
+}
+
+.restaurant-meta-item svg {
+  color: #E31837;
+}
+
+.restaurant-promo-banner {
+  margin-top: 16px;
+  padding: 12px 16px;
+  border-radius: 10px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* Menu */
+.restaurant-menu {
+  background: white;
+  margin: 20px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.menu-categories {
+  display: flex;
+  gap: 8px;
+  padding: 16px 20px;
+  border-bottom: 1px solid #f0f0f0;
+  overflow-x: auto;
+}
+
+.menu-categories::-webkit-scrollbar {
+  display: none;
+}
+
+.menu-category-btn {
+  padding: 10px 20px;
+  background: #f5f5f7;
+  border: none;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #4b5563;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+}
+
+.menu-category-btn:hover {
+  background: #ebebed;
+}
+
+.menu-category-btn.active {
+  background: #E31837;
+  color: white;
+}
+
+.menu-items {
+  padding: 8px;
+}
+
+.menu-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  border-radius: 16px;
+  transition: all 0.2s ease;
+}
+
+.menu-item:hover {
+  background: #f8f9fa;
+}
+
+.menu-item-img {
+  width: 80px;
+  height: 80px;
+  border-radius: 12px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.menu-item-info {
+  flex: 1;
+}
+
+.menu-item-info h4 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0 0 4px;
+}
+
+.menu-item-info p {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 0 0 8px;
+  line-height: 1.4;
+}
+
+.menu-item-price {
+  font-size: 15px;
+  font-weight: 700;
+  color: #E31837;
+}
+
+.menu-item-actions {
+  flex-shrink: 0;
+}
+
+.menu-item-add {
+  width: 40px;
+  height: 40px;
+  background: linear-gradient(135deg, #E31837, #ff4757);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s ease;
+}
+
+.menu-item-add:hover {
+  transform: scale(1.1);
+}
+
+.menu-item-qty {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  background: #f5f5f7;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.menu-item-qty button {
+  width: 36px;
+  height: 36px;
+  background: transparent;
+  border: none;
+  color: #1a1a2e;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.menu-item-qty button:hover {
+  background: #ebebed;
+}
+
+.menu-item-qty span {
+  width: 32px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+/* Floating Cart */
+.restaurant-floating-cart {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  border-radius: 16px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  z-index: 100;
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateX(-50%) translateY(20px); }
+  to { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+
+.floating-cart-info {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #4b5563;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.floating-cart-btn {
+  padding: 12px 24px;
+  background: linear-gradient(135deg, #E31837, #ff4757);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.floating-cart-btn:hover {
+  transform: scale(1.02);
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .restaurant-hero {
+    height: 220px;
+  }
+  
+  .restaurant-info-card {
+    margin: -30px 12px 0;
+    padding: 20px;
+  }
+  
+  .restaurant-info-header h1 {
+    font-size: 20px;
+  }
+  
+  .restaurant-menu {
+    margin: 16px 12px;
+  }
+  
+  .menu-item-img {
+    width: 64px;
+    height: 64px;
+  }
+}
